@@ -1,0 +1,22 @@
+part,spec,category,scope,qty_per_sensor,qty_system,unit_usd,extended_usd,service_life_years
+MCU board,ESP32-S3 module board,electronics,sensor,1,18,7.0,126.0,5
+Geophone,SM-24 class,sensing,sensor,1,18,9.0,162.0,8
+MEMS microphone,ICS-43434 class,sensing,sensor,1,18,2.0,36.0,8
+LoRa radio,SX1262 class module,radio,sensor,1,18,8.0,144.0,5
+Antenna,868/915MHz whip + pigtail,radio,sensor,1,18,1.8,32.4,5
+Battery cells,18650 Li-ion,power,sensor,2,36,3.0,108.0,3
+Charger/boost board,TP4056-class + boost,power,sensor,1,18,2.2,39.6,5
+Solar panel,5W mono + bracket,power,sensor,1,18,7.0,126.0,10
+Enclosure,IP65 box,mechanical,sensor,1,18,4.5,81.0,8
+Cable glands,"PG7, pair",mechanical,sensor,2,36,0.4,14.4,8
+Mounting stake,galv. steel spike + clamp,mechanical,sensor,1,18,2.6,46.8,10
+Custom PCB,"2-layer, small run",electronics,sensor,1,18,2.5,45.0,5
+Passives/connectors,"caps, resistors, JST, headers",electronics,sensor,1,18,1.5,27.0,5
+Seal/desiccant/labels,"silicone, silica, UV label",mechanical,sensor,1,18,0.7,12.6,3
+Gateway SBC,Pi-class 4GB + case,gateway,gateway,0,1,55.0,55.0,5
+LoRa concentrator,SX1302-class hat,gateway,gateway,0,1,40.0,40.0,5
+Gateway storage,64GB high-endurance microSD,gateway,gateway,0,1,10.0,10.0,3
+Gateway PSU/UPS,5V PSU + small UPS hat,gateway,gateway,0,1,22.0,22.0,4
+Gateway antenna/cable,fibreglass omni + coax,gateway,gateway,0,1,15.0,15.0,8
+TOTAL,,,,,,,1142.8,
+TOTAL_WITH_25PCT_CONTINGENCY,,,,,,,1428.5,

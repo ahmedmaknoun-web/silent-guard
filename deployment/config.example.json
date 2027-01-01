@@ -1,0 +1,38 @@
+{
+ "version": "v10-simulation",
+ "published": false,
+ "site_name": "pilot-site",
+ "perimeter_m": 320,
+ "sensor_count": 16,
+ "sensor_range_m": 25,
+ "gate_count": 1,
+ "false_alert_budget_per_day": 0.5,
+ "threshold": 0.94,
+ "tag_gate_k": 2.45,
+ "credential_life_h": 24,
+ "red_sla_s": 120,
+ "zones": [
+  {
+   "id": 1,
+   "name": "gate",
+   "risk": 0.8
+  },
+  {
+   "id": 2,
+   "name": "perimeter",
+   "risk": 0.5
+  }
+ ],
+ "calibration_taps_per_node": 10,
+ "privacy": "features only; no raw audio; no cameras",
+ "tag_freshness_s": 10,
+ "heartbeat_timeout_s": 120,
+ "ir_beam_heights_m": [
+  0.15,
+  0.35,
+  0.85,
+  1.4
+ ],
+ "ir_wavelength_nm": 940,
+ "blue_rule": "exact track/tag counts, fresh bound tags only"
+}

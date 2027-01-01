@@ -1,0 +1,87 @@
+{
+ "version": "v10-simulation",
+ "published": false,
+ "files": [
+  {
+   "path": "python/system_v10.py",
+   "bytes": 27208,
+   "sha256": "76439b7df741dcf975801ca172768fa733a8855f8bb2357ddcadabf471375402"
+  },
+  {
+   "path": "python/system_v9.py",
+   "bytes": 24174,
+   "sha256": "e30c4abfbecf5a98f6e01fd33c834622005d5f42829072e0fcb2a206b35b1e4a"
+  },
+  {
+   "path": "python/system_v8_ir.py",
+   "bytes": 19690,
+   "sha256": "7dd9a17cdfd939ad6e4ea4ca39c45a0be9e0898af7a2ee8b7c0b3b64b182b26a"
+  },
+  {
+   "path": "python/system_v7.py",
+   "bytes": 24801,
+   "sha256": "1065c0e8b142e1f2cdcd1cb2109de4b357a29d530f3d807864c1f7d5bb84eb90"
+  },
+  {
+   "path": "python/system_v6.py",
+   "bytes": 28492,
+   "sha256": "04ada640272029a8b0455c84500a3581afdb188bf0374a6618a7a395c9932aca"
+  },
+  {
+   "path": "python/silent_guard.py",
+   "bytes": 27640,
+   "sha256": "17dcc2d77706c9d8bd2ee70970b81bae1b9feda908bd8b750d20da1a804e8140"
+  },
+  {
+   "path": "cpp/silent_guard_v10.hpp",
+   "bytes": 3117,
+   "sha256": "bb83e9d9e96f2cf533c912ab53862a0a88dc1c067286fa07e6fd6fa56560058c"
+  },
+  {
+   "path": "cpp/test_v10.cpp",
+   "bytes": 2452,
+   "sha256": "cb7b18a59ca4520825fa491fd45ac1331f60053a3240c01a8cd26533dc3b0e54"
+  },
+  {
+   "path": "cpp/silent_guard_v7.hpp",
+   "bytes": 4408,
+   "sha256": "d2ecc773bda8da3edb56c56af8ae5c0bc802a4274344de3601a14b50688dcb9d"
+  },
+  {
+   "path": "cpp/test_v7.cpp",
+   "bytes": 1506,
+   "sha256": "01648146209dc13c31aaef4fb2e8f3783f113950cef1d14a0c6acc7f20f06f3a"
+  },
+  {
+   "path": "FIELD_TEST.md",
+   "bytes": 5248,
+   "sha256": "ac8e01076e1fb782dfddf65122ef99c5cf856311aedbc51160d99b62ea87ac94"
+  },
+  {
+   "path": "SECURITY.md",
+   "bytes": 7456,
+   "sha256": "12bb802f2114c2405ad6006c2450d73b1773c651e4a2b6df4c9634879784e18b"
+  },
+  {
+   "path": "README.md",
+   "bytes": 20105,
+   "sha256": "1f234b5cdd166becf229d43b96f7d6e52db0ee1a6e0d36b7a4fead3475446005"
+  },
+  {
+   "path": "deployment/config.example.json",
+   "bytes": 706,
+   "sha256": "48dc9faaaecaae4c23b369278c88cc51c4ce673d567c7209108d0158a02fded3"
+  },
+  {
+   "path": "deployment/INSTALL.md",
+   "bytes": 1153,
+   "sha256": "5ca5174ff2580966c43b1c5f2da42b115da8392c7f09d27ccf96b1d21e2071cf"
+  },
+  {
+   "path": "deployment/operator.html",
+   "bytes": 50542,
+   "sha256": "12f4b54e53389625503057002731c92082f4de76abd350709ece77db49abafc3"
+  }
+ ],
+ "rollback": "keep previous manifest; restore files by hash; config is versioned separately"
+}
